@@ -57,7 +57,7 @@ GCC_PREFIX_HEADER = Source/Mumble.pch
 
 VALIDATE_PRODUCT = YES
 
-OTHER_LDFLAGS = -all_load -ObjC -lc++
+OTHER_LDFLAGS = -all_load -ObjC -lc++ -framework AVFoundation
 
 ENABLE_BITCODE = NO
 
